@@ -66,9 +66,9 @@ modules:
       # and apply_extra unpacks it into /app/extra.
       - type: extra-data
         filename: beeper.AppImage
-        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.366-x86_64.AppImage
-        sha256: aa1d919b74d722debd1bdcd61e14e639fd4439994df5e433ab902bd3f43347ee
-        size: 246880863
+        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.386-x86_64.AppImage
+        sha256: 09ab14c727903418015a22e7ee50078c899df9caaf86c48a926b5563d89a5837
+        size: 190460929
 
       - type: file
         path: apply_extra
